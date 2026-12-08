@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Khin (Sabrina) Yone — Computer Science PhD student researching natural language processing, language model reasoning, and trustworthy AI.">
+  <meta name="theme-color" content="#f8f7f3">
+  <title>Khin (Sabrina) Yone | Research & AI</title>
+  <style>
+    :root { color-scheme: light; --bg:#f8f7f3; --paper:#fffefa; --ink:#252c2a; --muted:#505b56; --accent:#285b50; --line:#d8ddd5; --soft:#e9efe8; --width:1040px; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    a { color:var(--accent); text-underline-offset:4px; }
+    a:hover { text-decoration-thickness:2px; }
+    a:focus-visible { outline:3px solid var(--accent); outline-offset:5px; border-radius:2px; }
+    .wrap { max-width:var(--width); margin:auto; padding-inline:32px; }
+    .skip { position:absolute; top:-100px; left:12px; padding:8px 16px; background:var(--paper); z-index:3; }
+    .skip:focus { top:12px; }
+    header { border-bottom:1px solid var(--line); }
+    .nav { min-height:76px; display:flex; justify-content:space-between; align-items:center; gap:22px; flex-wrap:wrap; padding-block:16px; }
+    .brand { font-weight:750; color:var(--ink); text-decoration:none; letter-spacing:-.03em; }
+    nav { display:flex; flex-wrap:wrap; gap:8px 22px; }
+    nav a { font-size:.9rem; color:var(--muted); text-decoration:none; font-weight:550; }
+    nav a:hover { color:var(--accent); text-decoration:underline; }
+    .hero { display:grid; grid-template-columns:minmax(0,1fr) 245px; align-items:center; gap:58px; padding-block:92px 72px; }
+    .eyebrow,.section-num,.meta { font-size:.73rem; font-weight:700; text-transform:uppercase; letter-spacing:.14em; color:var(--accent); }
+    h1,h2,h3,p { margin-top:0; }
+    h1,h2 { font-family:Georgia,"Times New Roman",serif; font-weight:400; line-height:1.13; letter-spacing:-.035em; }
+    h1 { font-size:clamp(2.8rem,6.5vw,5rem); margin:13px 0 12px; }
+    h1 span { display:block; font-size:.57em; color:var(--accent); letter-spacing:-.025em; margin-top:5px; }
+    .subtitle { font-size:1.1rem; font-weight:650; margin-bottom:18px; }
+    .lede { max-width:650px; color:var(--muted); font-size:1.04rem; }
+    .links { display:flex; flex-wrap:wrap; gap:10px; margin-top:26px; }
+    .links a { font-size:.88rem; padding:8px 14px; border:1px solid var(--line); border-radius:6px; text-decoration:none; font-weight:600; background:var(--paper); }
+    .links a.primary { background:var(--accent); color:white; border-color:var(--accent); }
+    .links a:hover { outline:1px solid var(--accent); }
+    .portrait { aspect-ratio: 1; border:1px solid var(--line); border-radius:50% 50% 12px 12px; background:var(--soft); display:grid; place-items:center; position:relative; overflow:hidden; }
+    .portrait::before,.portrait::after { content:""; position:absolute; border:1px solid #b9cec1; width:83%; aspect-ratio:1; border-radius:50%; }
+    .portrait::after { width:65%; }
+    .portrait span { font:normal 4rem/1 Georgia,serif; color:var(--accent); position:relative; z-index:1; }
+    .portrait img { width:100%; height:100%; object-fit:cover; position:absolute; inset:0; z-index:2; }
+    .portrait-note { text-align:center; margin:12px 0 0; font-size:.8rem; color:var(--muted); }
+    section { padding-block:48px; border-top:1px solid var(--line); scroll-margin-top:20px; }
+    .section-heading { display:flex; align-items:baseline; gap:15px; margin-bottom:24px; }
+    h2 { font-size:clamp(1.9rem,3.4vw,2.6rem); margin:0; }
+    h3 { font-size:1.08rem; line-height:1.45; margin-bottom:8px; letter-spacing:-.015em; }
+    .intro { max-width:780px; color:var(--muted); }
+    .tags { display:flex; flex-wrap:wrap; gap:8px; padding:0; margin:18px 0 0; list-style:none; }
+    .tags li { font-size:.83rem; padding:5px 12px; border-radius:24px; background:var(--soft); color:var(--accent); }
+    .publication { display:grid; grid-template-columns:116px 1fr; gap:22px; background:var(--paper); border:1px solid var(--line); border-radius:10px; padding:24px; }
+    .publication p,.project p,.education p { color:var(--muted); margin-bottom:10px; }
+    .publication .meta { padding-top:5px; }
+    .publication a,.project a { font-weight:650; font-size:.88rem; }
+    .textlinks { display:flex; flex-wrap:wrap; gap:18px; }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+    .project { border:1px solid var(--line); background:var(--paper); padding:24px; border-radius:10px; }
+    .project .meta { display:block; margin-bottom:12px; }
+    .project p { font-size:.94rem; }
+    .education { display:grid; grid-template-columns:160px 1fr; gap:24px; padding:19px 0; border-bottom:1px solid var(--line); }
+    .education:last-child { border-bottom:0; }
+    .education time,.education .date { color:var(--muted); font-size:.86rem; padding-top:3px; }
+    .education p { margin:0; }
+    .award { margin-top:20px; padding:16px 20px; background:var(--soft); border-radius:8px; }
+    .award p { margin:0; }
+    footer { border-top:1px solid var(--line); padding-block:28px; color:var(--muted); font-size:.85rem; }
+    .footer-inner { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+    @media(max-width:720px) { .wrap { padding-inline:22px; } .hero { grid-template-columns:1fr; gap:28px; padding-block:54px 48px; } .portrait-wrap { max-width:180px; } .grid { grid-template-columns:1fr; } section { padding-block:36px; } .publication,.education { grid-template-columns:1fr; gap:6px; } nav { gap:8px 16px; } }
+    @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home">Khin Yone.</a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+        <!-- Upload cv.pdf and uncomment the next line to add your CV. -->
+        <!-- <a href="cv.pdf">CV</a> -->
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <div class="hero" id="home">
+      <div>
+        <div class="eyebrow">NLP · Reasoning · Trustworthy AI</div>
+        <h1>Khin Yone <span>(Sabrina)</span></h1>
+        <p class="subtitle">Computer Science Ph.D. student · University of Utah</p>
+        <p class="lede">Hi! I'm Khin, but I also go by Sabrina. I'm interested in making language models more reliable, interpretable, and useful in real-world applications.</p>
+        <div class="links" aria-label="Professional links">
+          <a class="primary" href="mailto:koekent@gmail.com">Email</a>
+          <a href="https://scholar.google.com/citations?user=5Q6EvksAAAAJ&amp;hl=en">Google Scholar</a>
+          <a href="https://github.com/kyone138">GitHub</a>
+          <a href="https://www.linkedin.com/in/khin-yone-53b4b6196/">LinkedIn</a>
+        </div>
+      </div>
+      <div class="portrait-wrap">
+        <div class="portrait">
+          <span aria-hidden="true">KY</span>
+          <!-- To add a headshot, upload profile.jpg and uncomment the next line. -->
+          <!-- <img src="profile.jpg" alt="Khin (Sabrina) Yone" width="500" height="500"> -->
+        </div>
+        <p class="portrait-note">Salt Lake City, Utah</p>
+      </div>
+    </div>
+    <section id="about" aria-labelledby="about-title">
+      <div class="section-heading"><span class="section-num">01</span><h2 id="about-title">About me</h2></div>
+      <p class="intro">I am a Computer Science Ph.D. student at the University of Utah. Previously, I completed an M.S. in Natural Language Processing and a B.S. in Computer Science at the University of California, Santa Cruz.</p>
+      <p class="intro">My research explores how we can make AI systems reason more effectively and evaluate whether their outputs are faithful, consistent, and trustworthy. I am especially interested in combining structured reasoning with language models, and in applying these methods to human-centered and sensitive domains.</p>
+      <ul class="tags" aria-label="Research interests"><li>Natural language processing</li><li>LLM reasoning</li><li>Neuro-symbolic AI</li><li>Retrieval-augmented generation</li><li>Agentic AI</li><li>Faithfulness &amp; explainability</li><li>Human-centered AI</li></ul>
+    </section>
+    <section id="publications" aria-labelledby="pub-title">
+      <div class="section-heading"><span class="section-num">02</span><h2 id="pub-title">Selected publications</h2></div>
+      <article class="publication">
+        <div class="meta">LREC 2026</div>
+        <div>
+          <h3>Reasoning Graph-Structured Question Answering: Datasets and Insights from LLM Benchmarking</h3>
+          <p><strong>Khin Yone</strong> and co-authors</p>
+          <p>Graph-structured multi-hop question answering datasets for analyzing how language models handle different reasoning patterns.</p>
+          <div class="textlinks"><a href="https://aclanthology.org/2026.lrec-1.414/">Paper</a><a href="https://arxiv.org/abs/2411.00369">Earlier preprint</a></div>
+        </div>
+      </article>
+      <p style="margin:17px 0 0"><a href="https://scholar.google.com/citations?user=5Q6EvksAAAAJ&amp;hl=en">View my Google Scholar profile</a></p>
+    </section>
+    <section id="projects" aria-labelledby="projects-title">
+      <div class="section-heading"><span class="section-num">03</span><h2 id="projects-title">Research &amp; projects</h2></div>
+      <div class="grid">
+        <article class="project"><span class="meta">LLM reasoning</span><h3>Graph-structured question answering</h3><p>Developing structured datasets and retrieval approaches to study multi-hop reasoning, evidence selection, and faithfulness in language models.</p><a href="https://aclanthology.org/2026.lrec-1.414/">Related publication</a></article>
+        <article class="project"><span class="meta">Human-centered NLP</span><h3>Simulated clients for counselor training</h3><p>Exploring persona-conditioned language models for simulated counseling conversations, with an emphasis on behavioral consistency and reliable evaluation.</p></article>
+        <article class="project"><span class="meta">AI &amp; accessibility</span><h3>Agentic web accessibility</h3><p>Investigating language model agents that adapt web interfaces to individual accessibility needs, including color vision differences.</p></article>
+        <article class="project"><span class="meta">Retrieval &amp; agents</span><h3>Trustworthy RAG systems</h3><p>Building and evaluating retrieval-augmented generation and agentic workflows, focusing on retrieval accuracy, interpretable reasoning, and verifiable outputs.</p></article>
+      </div>
+    </section>
+    <section id="education" aria-labelledby="education-title">
+      <div class="section-heading"><span class="section-num">04</span><h2 id="education-title">Education &amp; recognition</h2></div>
+      <div class="education"><span class="date">2026 – Present</span><div><h3>Ph.D. in Computer Science</h3><p>University of Utah</p></div></div>
+      <div class="education"><span class="date">2023 – 2025</span><div><h3>M.S. in Natural Language Processing</h3><p>University of California, Santa Cruz</p></div></div>
+      <div class="education"><span class="date">2019 – 2023</span><div><h3>B.S. in Computer Science</h3><p>University of California, Santa Cruz · Minor in Language Studies</p></div></div>
+      <div class="award"><p><strong>QUAD Fellow</strong> · 2024 cohort</p></div>
+    </section>
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="section-heading"><span class="section-num">05</span><h2 id="contact-title">Let's connect.</h2></div>
+      <p class="intro">I'm interested in connecting with people working on NLP, trustworthy AI, and human-centered applications of language models. Feel free to reach out.</p>
+      <p><a href="mailto:koekent@gmail.com">koekent@gmail.com</a></p>
+      <div class="links"><a href="https://www.linkedin.com/in/khin-yone-53b4b6196/">LinkedIn</a><a href="https://github.com/kyone138">GitHub</a><a href="https://scholar.google.com/citations?user=5Q6EvksAAAAJ&amp;hl=en">Google Scholar</a></div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><span>© 2026 Khin Yone</span><a href="#home">Back to top ↑</a></div></footer>
+</body>
+</html>
